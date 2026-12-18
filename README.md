@@ -425,3 +425,6 @@ Built with ❤️ by the Trustchain Team | Powered by Stellar Soroban
 
 <!-- handsoff-issue-252 -->
 - #252: Validate candidate addresses and emit audit events across escrow peer and admin setters
+
+<!-- handsoff-issue-253 -->
+- #253: Add non-destructive cancellation methods for pending escrow peer rotations
