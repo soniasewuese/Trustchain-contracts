@@ -422,3 +422,6 @@ Built with ❤️ by the Trustchain Team | Powered by Stellar Soroban
 
 <!-- handsoff-issue-251 -->
 - #251: Halt untracked balance sweeps while the escrow protocol is paused
+
+<!-- handsoff-issue-252 -->
+- #252: Validate candidate addresses and emit audit events across escrow peer and admin setters
