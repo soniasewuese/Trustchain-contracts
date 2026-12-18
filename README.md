@@ -419,3 +419,6 @@ Built with ❤️ by the Trustchain Team | Powered by Stellar Soroban
 
 <!-- handsoff-issue-250 -->
 - #250: Align mark_holdback_escrow caller authorization with standalone mode
+
+<!-- handsoff-issue-251 -->
+- #251: Halt untracked balance sweeps while the escrow protocol is paused
